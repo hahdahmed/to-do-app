@@ -1,0 +1,20 @@
+# Flutter
+/build/
+**/build/
+.dart_tool/
+
+# Android
+android/.gradle/
+android/app/build/
+
+# iOS
+ios/Pods/
+
+# APK / App bundles
+*.apk
+*.aab
+
+# IDE
+*.iml
+.idea/
+.vscode/
