@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:to_do_app/ui_screens/register_screen.dart';
 import 'package:to_do_app/widgets/app_button_widget.dart';
 import 'package:to_do_app/widgets/app_text_field.dart';
 
@@ -100,7 +101,18 @@ class _LoginState extends State<Login> {
                   style: TextStyle(color: Colors.white),
                 ),
                 SizedBox(width: 5),
-                Text("register", style: TextStyle(color: Colors.white)),
+                GestureDetector(
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => RegisterScreen()),
+                    );
+                  },
+                  child: Text(
+                    "register",
+                    style: TextStyle(color: Colors.white),
+                  ),
+                ),
               ],
             ),
           ],

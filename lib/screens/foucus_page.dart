@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'package:to_do_app/provider/theme_provider.dart';
 
 class FoucusPage extends StatefulWidget {
   const FoucusPage({super.key});
@@ -10,6 +12,21 @@ class FoucusPage extends StatefulWidget {
 class _FoucusPageState extends State<FoucusPage> {
   @override
   Widget build(BuildContext context) {
-    return const Placeholder();
+    final themeProvider = context.watch<ThemeProvider>();
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text("data"),
+        actions: [
+          IconButton(
+            onPressed: () {
+              themeProvider.changeTheme(!themeProvider.isDark);
+            },
+            icon: Icon(
+              themeProvider.isDark ? Icons.light_mode : Icons.dark_mode,
+            ),
+          ),
+        ],
+      ),
+    );
   }
 }

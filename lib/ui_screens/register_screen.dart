@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:to_do_app/screens/profile_page.dart';
+
 import 'package:to_do_app/widgets/app_button_widget.dart';
 import 'package:to_do_app/widgets/app_text_field.dart';
 
@@ -105,7 +107,18 @@ class _RegisterScreenState extends State<RegisterScreen> {
                   style: TextStyle(color: Colors.white),
                 ),
                 SizedBox(width: 5),
-                Text(" Login", style: TextStyle(color: Colors.white)),
+                GestureDetector(
+                  onTap: () {
+                    Navigator.push(
+                      context,
+                      MaterialPageRoute(builder: (context) => ProfilePage()),
+                    );
+                  },
+                  child: Text(
+                    "profile page",
+                    style: TextStyle(color: Colors.white),
+                  ),
+                ),
               ],
             ),
           ],
